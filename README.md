@@ -1,5 +1,5 @@
 # TIC-TAC-TOE
-#### **Video Link**:
+#### **Video Link**: https://youtu.be/07tQ5il1qS0
 #### **Prerequisites**: Python 3.x installed in system and random module
 #### **Description**:
 This project is a terminal based Tic Tac Toe game written in C. It spports two modes of playing: 
